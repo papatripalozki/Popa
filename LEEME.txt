@@ -1,3 +1,0 @@
-TINY SIZE - Forge 1.20.1  (/size 1 a /size 64, /size normal)
-Sube todos estos archivos a la raiz de un repositorio de GitHub.
-Despues crea el archivo .github/workflows/build.yml (ver las instrucciones del chat).
